@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>火影忍者720集_火影忍者全集剧情解析_忍界名场面盘点</title>
+<meta name="description" content="火影忍者720集全集资料站：剧情分阶段解析、忍界名场面盘点、角色成长脉络与观看顺序指南，帮助你高效回顾经典长番。">
+<meta name="keywords" content="火影忍者720集,火影忍者全集,火影剧情解析,忍界名场面">
+<link rel="canonical" href="https://example.com/huoying-720">
+<style>
+:root{
+  --brand:#e05a2b;
+  --brand-deep:#b53f14;
+  --brand-soft:#fdece4;
+  --ink:#1d2330;
+  --ink-2:#4a5468;
+  --line:#e3e7ee;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --accent:#2b6cb0;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,35,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),#f08a3c);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(224,90,43,.35);
+}
+.logo small{display:block;font-size:.68rem;color:var(--ink-2);font-weight:500;letter-spacing:1px}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid #f3c9b7;color:var(--brand-deep);
+  width:44px;height:42px;border-radius:10px;font-size:1.2rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.22s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 85% 15%,rgba(224,90,43,.18),transparent 55%),
+    radial-gradient(circle at 10% 90%,rgba(43,108,176,.16),transparent 50%),
+    linear-gradient(180deg,#ffffff,#f2f5fa);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  padding:.32rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;
+}
+h1{font-size:clamp(1.65rem,3.6vw,2.5rem);line-height:1.3;margin:.85rem 0 .6rem;letter-spacing:-.5px}
+h1 .hl{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.3rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.68rem 1.35rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(224,90,43,.3)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.8rem;color:var(--ink-2)}
+.hero-art{position:relative}
+.hero-art img{border-radius:20px;box-shadow:0 18px 44px rgba(29,35,48,.18)}
+.hero-art .tag{
+  position:absolute;bottom:14px;left:14px;background:rgba(29,35,48,.82);color:#fff;
+  padding:.4rem .85rem;border-radius:999px;font-size:.78rem;letter-spacing:.5px;
+}
+
+/* Sections */
+section{padding:3.1rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+}
+h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:.3rem 0 .5rem}
+.section-head p{color:var(--ink-2);margin:0;max-width:62ch}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;
+  margin-bottom:1.4rem;padding:.85rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.filter-bar label{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  padding:.45rem .8rem;border:1px solid var(--line);border-radius:9px;font-size:.88rem;
+  font-family:inherit;width:190px;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(224,90,43,.12)}
+
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(29,35,48,.14);border-color:#f0c3ae}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef1f6}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card .arc-tag{
+  position:absolute;top:10px;left:10px;background:rgba(224,90,43,.94);color:#fff;
+  font-size:.72rem;padding:.2rem .65rem;border-radius:999px;font-weight:700;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.65rem}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .6rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:.28rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.icon-btn.saved{background:#e8f1fb;border-color:var(--accent);color:var(--accent);font-weight:700}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),#9fc0e4)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:baseline}
+.timeline .range{font-size:.78rem;color:var(--brand-deep);font-weight:700;background:var(--brand-soft);padding:.1rem .55rem;border-radius:999px}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .plus{color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{margin-top:0}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{display:flex;gap:.55rem;color:var(--ink-2);font-size:.94rem}
+.checklist li::before{content:"◆";color:var(--brand);font-size:.8rem;line-height:1.9}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#1d2330,#2c3648);color:#fff;border-radius:20px;
+  padding:2.4rem 2rem;display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 44px rgba(29,35,48,.24);
+}
+.cta-band h2{color:#fff;margin:0 0 .5rem}
+.cta-band p{margin:0;color:#c7d0e0;font-size:.94rem;max-width:56ch}
+.cta-band .btn-primary{background:#f08a3c;box-shadow:none}
+.cta-band .btn-primary:hover{background:#e05a2b}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1d2330;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(224,90,43,.4);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Footer */
+.site-footer{background:#161b25;color:#aeb8c8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#aeb8c8}
+.site-footer a:hover{color:#f08a3c;text-decoration:none}
+.footer-bottom{border-top:1px solid #2a3343;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{order:-1}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(29,35,48,.12);display:none;padding:.6rem 4%}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .8rem}
+  .grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero{padding:2.2rem 0 2.4rem}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.8rem 1.3rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"火影忍者720集",
+  "url":"https://example.com/huoying-720",
+  "description":"火影忍者720集全集资料站：剧情分阶段解析、忍界名场面盘点、角色成长脉络与观看顺序指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"忍界资料馆"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="火影忍者720集首页">
+      <span class="logo-mark">忍</span>
+      <span>火影忍者720集<small>NARUTO 全季资料馆</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#arcs" class="active">剧情分册</a></li>
+        <li><a href="#timeline">追番时间线</a></li>
+        <li><a href="#highlights">名场面</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">全集档案 · 2026 更新</span>
+        <h1>火影忍者720集，<span class="hl">从头到尾</span>的忍界复刻手册</h1>
+        <p class="lead">从木叶忍者学校的吊车尾少年，到忍界大战后的和平年代，火影忍者720集把成长、羁绊与牺牲铺陈得完整而绵长。本站按篇章梳理全番结构，标记高频名场面与关键转折，给回顾党、补番党与考据党一条清晰的阅读路径。</p>
+        <div class="hero-actions">
+          <a href="#arcs" class="btn btn-primary">进入剧情分册 →</a>
+          <button class="btn btn-ghost" id="shareTopBtn">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>720</strong><span>集完整篇幅</span></div>
+          <div><strong>9</strong><span>主要叙事阶段</span></div>
+          <div><strong>60+</strong><span>核心角色脉络</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=900&q=70"
+             alt="火影忍者720集中的忍者世界氛围插画，呈现夜色中的城市剪影" loading="eager">
+        <span class="tag">火影忍者720集 · 忍界档案</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="arcs">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Story Arcs</div>
+        <h2>剧情分册：把 720 集拆成可读的九段</h2>
+        <p>火影忍者720集并非线性均匀推进，而是由若干情绪浓度极高的篇章拼接而成。下方按时间顺序划分阶段，点击标签或输入关键词可快速筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput">筛选</label>
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="growth">成长线</button>
+        <button class="chip" data-cat="conflict">战争与冲突</button>
+        <button class="chip" data-cat="bond">羁绊与情感</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索篇章名，如：晓" aria-label="搜索篇章名称">
+        </div>
+      </div>
+
+      <div class="grid" id="arcGrid">
+
+        <article class="card" data-cat="growth" data-name="忍者学校篇 波之国 中忍考试">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521193089946-7aa29d1fe776?auto=format&fit=crop&w=700&q=70"
+                 alt="木叶忍者学校时期的火影忍者剧情氛围图" loading="lazy">
+            <span class="arc-tag">第 1–80 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>忍者学校与波之国</h3>
+            <p>分班、爬树、踩水，第一次真正面对“死亡”这个词。第七班在波之国的经历，为整部火影忍者720集定下基调：忍术只是外壳，选择才是内核。</p>
+            <div class="card-meta">
+              <span>关键词：团队雏形</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="128">♥ <span>128</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="conflict" data-name="中忍考试 大蛇丸 木叶崩溃">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70"
+                 alt="中忍考试篇章的战斗场景氛围图，对应火影忍者720集高燃段落" loading="lazy">
+            <span class="arc-tag">第 81–135 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>中忍考试与木叶崩溃</h3>
+            <p>死亡森林的三人协作、宁次与鸣人的理解之争、屋顶上的师徒对决。这一篇章让火影从少年冒险转为政治与力量的博弈。</p>
+            <div class="card-meta">
+              <span>关键词：师徒裂痕</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="204">♥ <span>204</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bond" data-name="追寻佐助 宇智波 终结之谷">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1477346611705-65d1883cee1e?auto=format&fit=crop&w=700&q=70"
+                 alt="终结之谷决斗氛围图，对应火影忍者720集佐助与鸣人初次对决" loading="lazy">
+            <span class="arc-tag">第 136–220 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>追寻佐助与终结之谷</h3>
+            <p>“把佐助带回来”成为鸣人此后数百集的行为原点。终结之谷的第一战没有胜者，只有两个少年各自认下的执念。</p>
+            <div class="card-meta">
+              <span>关键词：执念起点</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="267">♥ <span>267</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="growth" data-name="疾风传 修行 晓 木叶">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70"
+                 alt="疾风传时期角色成长主题图，火影忍者720集第二阶段开端" loading="lazy">
+            <span class="arc-tag">第 221–360 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>疾风传：重逢与晓的登场</h3>
+            <p>两年多的空白期后，鸣人带回新的忍术与更沉的心性。晓组织的登场，把火影忍者720集推向规模更大的组织对抗叙事。</p>
+            <div class="card-meta">
+              <span>关键词：组织对决</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="312">♥ <span>312</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="conflict" data-name="佩恩 六道 木叶袭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=700&q=70"
+                 alt="佩恩袭击木叶的高燃场景氛围图，火影忍者720集关键战役" loading="lazy">
+            <span class="arc-tag">第 361–500 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>佩恩袭村与仙人模式</h3>
+            <p>妙木山的修行换来与六道佩恩的对峙，木叶被夷平。鸣人在这场战斗里第一次直面“仇恨如何停止”的问题，也是全集情绪峰值之一。</p>
+            <div class="card-meta">
+              <span>关键词：和平之问</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="389">♥ <span>389</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="conflict" data-name="忍界大战 五影 斑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=70"
+                 alt="忍界大战阶段的宏大战场氛围图，对应火影忍者720集后期剧情" loading="lazy">
+            <span class="arc-tag">第 501–670 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>第四次忍界大战</h3>
+            <p>五影联军、秽土转生、十尾与月之眼计划。火影忍者720集的战场在此扩至整个忍界，个人意志与宿命安排同时被推到极限。</p>
+            <div class="card-meta">
+              <span>关键词：全忍界同心</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="421">♥ <span>421</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bond" data-name="辉夜 封印 结局 终章">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70"
+                 alt="火影忍者720集终章阶段的宁静氛围图" loading="lazy">
+            <span class="arc-tag">第 671–700 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>辉夜封印与最终决战</h3>
+            <p>第七班再次并肩，终结之谷迎来第二次对决。火影忍者720集至此回答了两个问题：忍者是什么，以及同伴意味着什么。</p>
+            <div class="card-meta">
+              <span>关键词：第七班回归</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="455">♥ <span>455</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="growth" data-name="博人传 后日谈 和平 家庭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?auto=format&fit=crop&w=700&q=70"
+                 alt="和平年代家庭主题氛围图，对应火影忍者720集尾声与后续衔接" loading="lazy">
+            <span class="arc-tag">第 701–720 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>尾声与新时代衔接</h3>
+            <p>战争结束，木叶重建，角色们成家、任教、升职。火影忍者720集的后二十集更像一份结语，把当年那群少年安放进普通的日子里。</p>
+            <div class="card-meta">
+              <span>关键词：和平年代</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="198">♥ <span>198</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Watch Order</div>
+        <h2>追番时间线：按情绪曲线排的观看顺序</h2>
+        <p>如果你只有周末的空档，建议按下方的节奏分批观看，而不是平均分配。火影忍者720集的节奏特点，是“慢热铺垫—高燃爆发—长段收束”反复循环。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>预热期 <span class="range">第 1–80 集</span></h3>
+          <p>人物关系与忍术体系搭建，适合连续观看。波之国部分可以视作整部作品的“小样”，看它就能判断自己是否喜欢这种叙事方式。</p>
+        </li>
+        <li>
+          <h3>第一次爆发 <span class="range">第 81–135 集</span></h3>
+          <p>中忍考试几乎每集都有信息量，三天内看完体验最佳。这一段的心理博弈密度，是火影忍者720集中最常被回看的部分。</p>
+        </li>
+        <li>
+          <h3>情绪转折 <span class="range">第 136–220 集</span></h3>
+          <p>追寻佐助线把四位少年的关系彻底拉开。看到终结之谷那段时，建议暂停一下，先想清楚自己站在哪一边。</p>
+        </li>
+        <li>
+          <h3>中段长跑 <span class="range">第 221–500 集</span></h3>
+          <p>疾风传前中期的组织对抗与晓的曝光。这一段篇幅最长，适合每天两三集匀速推进，重点留意角色选择背后的理由。</p>
+        </li>
+        <li>
+          <h3>高潮收束 <span class="range">第 501–720 集</span></h3>
+          <p>忍界大战到尾声衔接。建议一次看完大战段落，连贯性带来的情绪积累，是单独挑几集看无法复制的。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="highlights">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Highlights</div>
+        <h2>名场面盘点：被反复重放的那些镜头</h2>
+        <p>以下镜头在火影忍者720集中出现频率最高，也是讨论度最持久的话题点。点击右侧爱心可为本条目点赞，状态会在本页即时保存。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70"
+                 alt="木叶村教室般的光影氛围图，代表火影忍者720集里的忍者学校记忆" loading="lazy">
+            <span class="arc-tag">第 3 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>“我，一定要成为火影”</h3>
+            <p>一句听起来幼稚的宣言，被后面七百多集反复验证。它不只是口号，也是整个人物弧线的锚点。</p>
+            <div class="card-meta">
+              <span>主题：宣言</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="512">♥ <span>512</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=700&q=70"
+                 alt="两人握手般的情感氛围图，象征火影忍者720集中的和解与理解" loading="lazy">
+            <span class="arc-tag">第 133 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>宁次的“命运”与改口</h3>
+            <p>从相信宿命到承认努力，宁次与鸣人的对话把宗家分家的旧账摊开，是火影忍者720集里最锋利的一次价值观交锋。</p>
+            <div class="card-meta">
+              <span>主题：宿命</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="437">♥ <span>437</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70"
+                 alt="对峙现场的氛围图，对应火影忍者720集终结之谷的第一战" loading="lazy">
+            <span class="arc-tag">第 134 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>终结之谷第一战</h3>
+            <p>螺旋丸与千鸟相撞，两个少年从同伴变成彼此追赶的目标。这一战之后，火影忍者720集的叙事主轴彻底确立。</p>
+            <div class="card-meta">
+              <span>主题：错位</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="498">♥ <span>498</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=700&q=70"
+                 alt="城市废墟般的光影氛围图，象征火影忍者720集佩恩袭击木叶的场景" loading="lazy">
+            <span class="arc-tag">第 388 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>木叶上空的神罗天征</h3>
+            <p>村落被压成平地的一瞬，是全番最具冲击力的画面之一。它逼所有主角直面一个难题：力量能否换来理解。</p>
+            <div class="card-meta">
+              <span>主题：代价</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="561">♥ <span>561</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=70"
+                 alt="并肩作战的氛围图，对应火影忍者720集忍界大战中的联合作战" loading="lazy">
+            <span class="arc-tag">第 645 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>第七班再次集结</h3>
+            <p>断掉的羁绊被重新拼起，三人联手也是给观众的长久交代。火影忍者720集在此处的情感回报，几乎覆盖了前面所有铺垫。</p>
+            <div class="card-meta">
+              <span>主题：并肩</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="523">♥ <span>523</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1530268729831-4b0b9e170218?auto=format&fit=crop&w=700&q=70"
+                 alt="黄昏下的山峦氛围图，代表火影忍者720集结尾处的落幕感" loading="lazy">
+            <span class="arc-tag">第 698 集</span>
+          </figure>
+          <div class="card-body">
+            <h3>第二次终结之谷对决</h3>
+            <p>这次没有输赢，只有两个耗尽力气的人躺在水面上说话。火影忍者720集用这一镜，把整部作品的羁绊主题收口。</p>
+            <div class="card-meta">
+              <span>主题：和解</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-n="604">♥ <span>604</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?auto=format&fit=crop&w=900&q=70"
+           alt="记录整理的笔记本与光影，象征火影忍者720集观看指南的准备工作" loading="lazy">
+      <div>
+        <div class="kicker">Viewing Guide</div>
+        <h2>看火影忍者720集之前，先弄清这几件事</h2>
+        <p>长篇作品最怕的不是长，而是没有目标。带着下面这几个问题进入火影忍者720集，观看体验会明显更聚焦、更少疲惫。</p>
+        <ul class="checklist">
+          <li>区分“主线”与“填充”：有些日常段落可以跳，但人物关系的建立往往就藏在这些段落里。</li>
+          <li>记住每个角色被改变的瞬间：火影忍者720集里，角色动机的转折通常发生在一两句话之内。</li>
+          <li>不要预设立场：前半段你会站队，后半段常常需要重新理解对手。</li>
+          <li>把大战段落整块看：连续观看能让情绪平铺直叙地堆到顶点，效果远好于零散回看。</li>
+          <li>留出尾声的时间：第 701 集之后不是附属内容，而是整部火影忍者720集的情绪收尾。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>常见问答：关于火影忍者720集的实用问题</h2>
+        <p>整理自补番频率最高的问题，点击问题即可展开或收起答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">火影忍者720集和疾风传是什么关系？<span class="plus">+</span></button>
+          <div class="faq-a"><p>720 集是全作的正片总数，其中前 220 集为少年期剧情，自第 221 集起进入疾风传阶段。疾风传并不是独立的另一部，而是火影忍者720集中时长最长的一段连续叙事。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以直接跳到忍界大战看吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以，但会失去大量情感铺垫。大战段落里的很多对话，回应的是前期篇章留下的旧账。建议至少补看中忍考试、追寻佐助、佩恩袭村三段，再进入火影忍者720集的后期部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">哪些集数属于原创或填充内容？<span class="plus">+</span></button>
+          <div class="faq-a"><p>原创段落大多集中在战斗之间的缓冲带，常用于展示角色日常与木叶生活。它们不影响主线走向，但有助于理解人物在任务之外的样子。按照本页时间线分批观看，可以自然避开重复感强的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第 701 集之后的内容还属于火影忍者720集吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>第 701 集之后仍在 720 集范围内，内容转向和平年代与家庭日常，为后续作品做衔接。它在叙事功能上相当于整部火影忍者720集的尾声。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">补番一般需要多长时间？<span class="plus">+</span></button>
+          <div class="faq-a"><p>按每天三集计算，火影忍者720集大约需要八个月；按每天十集的高强度观看，也需两个多月。更现实的方式是按本页的阶段划分，每周集中看一个篇章。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这份火影忍者720集档案收进收藏夹</h2>
+          <p>下次想回看某个篇章时，你只需要一个链接。点击右侧按钮复制本页地址，或直接收藏，方便随时对照剧情阶段与名场面。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>火影忍者720集</h4>
+        <p style="font-size:.88rem;margin:0;max-width:44ch">一个面向补番与回顾的忍界资料站，围绕火影忍者720集整理剧情阶段、观看顺序与讨论话题，帮助你在庞杂的集数里找到自己的路径。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#arcs">剧情分册</a></li>
+          <li><a href="#timeline">追番时间线</a></li>
+          <li><a href="#highlights">名场面盘点</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸话题</h4>
+        <ul>
+          <li><a href="#arcs">火影忍者全集结构</a></li>
+          <li><a href="#highlights">忍界名场面解析</a></li>
+          <li><a href="#timeline">疾风传播放顺序</a></li>
+          <li><a href="#guide">长篇动画补番方法</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 火影忍者720集 · 忍界资料馆</span>
+      <span>内容为剧情整理与观点，仅供浏览参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('nav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.textContent='☰';
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // 导航高亮
+  var sections=document.querySelectorAll('section[id]');
+  var navLinks=document.querySelectorAll('.nav a');
+  function onScroll(){
+    var pos=window.scrollY+120, cur='arcs';
+    sections.forEach(function(s){ if(s.offsetTop<=pos) cur=s.id; });
+    navLinks.forEach(function(l){
+      l.classList.toggle('active', l.getAttribute('href')==='#'+cur);
+    });
+    var top=document.getElementById('toTop');
+    top.classList.toggle('show', window.scrollY>420);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  // Toast
+  var toast=document.getElementById('toast'), tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){ toast.classList.remove('show'); },2100);
+  }
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#arcGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk = activeCat==='all' || card.dataset.cat===activeCat;
+      var kwOk = !kw || card.dataset.name.indexOf(kw)>-1;
+      var ok = catOk && kwOk;
+      card.style.display = ok?'flex':'none';
+      if(ok) shown++;
+    });
+    var tip=document.querySelector('.empty-tip');
+    if(shown===0){
+      if(!tip){
+        tip=document.createElement('p');
+        tip.className='empty-tip';
+        tip.textContent='没有匹配到相关篇章，试试换个关键词或切换筛选标签。';
+        document.getElementById('arcGrid').appendChild(tip);
+      }
+    }else if(tip){
+      tip.remove();
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var num=parseInt(btn.dataset.n,10);
+      btn.dataset.n = liked ? num+1 : num;
+      btn.querySelector('span').textContent=btn.dataset.n;
+      showToast(liked?'已点赞，感谢支持这条内容':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved?'已加入你的收藏':'已移出收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 复制链接
+  function copyLink(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给同好了');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click',copyLink);
+  document.getElementById('shareTopBtn').addEventListener('click',function(){
+    showToast('打开页面右上角菜单即可分享本页');
+  });
+
+  // 回到顶部
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
