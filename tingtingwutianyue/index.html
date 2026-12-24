@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>婷婷五天月关键词挖掘_长尾关键词布局_搜索意图分析</title>
+<meta name="description" content="婷婷五天月关键词挖掘服务，围绕五日月度周期完成关键词收集、长尾词布局与搜索意图分析，提供词库表、内容排期和机会词评估，助力内容站点稳定获得精准流量。">
+<meta name="keywords" content="婷婷五天月关键词挖掘,长尾关键词,关键词布局,搜索意图,词库分析">
+<meta name="author" content="婷婷五天月关键词挖掘">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.ttwtykw.com/">
+<meta property="og:title" content="婷婷五天月关键词挖掘_长尾关键词布局_搜索意图分析">
+<meta property="og:description" content="以五日为一个小周期、以月为大周期，系统梳理关键词需求，输出可执行的长尾词布局方案。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5dd8;
+  --brand-deep:#1f3f9e;
+  --brand-soft:#e6edff;
+  --accent:#00a58b;
+  --accent-soft:#e0f6f2;
+  --ink:#16202c;
+  --ink-2:#4a586a;
+  --ink-3:#77869a;
+  --line:#dde4ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,42,80,.08);
+  --shadow-sm:0 3px 12px rgba(24,42,80,.06);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+
+/* ---------- 顶部进度条 ---------- */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:120;transition:width .12s linear}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.3px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{
+  display:block;padding:.5rem .78rem;border-radius:10px;font-size:.94rem;font-weight:600;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-links a.is-active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;position:relative;
+}
+.nav-toggle span{position:absolute;left:11px;right:11px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle span:nth-child(1){top:15px}
+.nav-toggle span:nth-child(2){top:21px}
+.nav-toggle span:nth-child(3){top:27px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 480px at 12% -10%,#dfe8ff 0%,rgba(223,232,255,0) 62%),
+    radial-gradient(760px 420px at 92% 8%,#d7f5ee 0%,rgba(215,245,238,0) 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.36rem .8rem;border-radius:999px;
+  letter-spacing:.5px;margin-bottom:1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.75rem);font-weight:800;letter-spacing:-.5px;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,var(--accent-soft) 62%)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 22px rgba(47,93,216,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,93,216,.34);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2rem);flex-wrap:wrap;margin-top:.4rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);font-weight:800;line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.badge-float{
+  position:absolute;bottom:-14px;left:clamp(-6px,1vw,18px);
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;font-size:.86rem;
+}
+.badge-float strong{color:var(--accent);font-size:1.05rem}
+
+/* ---------- Section 通用 ---------- */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.section-head{max-width:44em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:1.4px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2.05rem);font-weight:800;letter-spacing:-.3px}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- 卡片网格 ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:clamp(1rem,2.4vw,1.6rem)}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(1rem,2.4vw,1.8rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,2.2vw,1.5rem);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d6f2}
+.card h3{font-size:1.08rem;font-weight:800;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.85rem;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.15rem;font-weight:800;
+}
+.card:nth-child(3n+2) .icon{background:var(--accent-soft);color:#0a7f6d}
+.card:nth-child(3n) .icon{background:#fff2dc;color:#a86a00}
+
+/* ---------- 周期流程 ---------- */
+.cycle{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1rem;counter-reset:step}
+.cycle-item{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem 1.1rem;counter-increment:step;transition:box-shadow .22s,transform .22s;
+}
+.cycle-item:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.cycle-item::before{
+  content:"0" counter(step);
+  position:absolute;top:.85rem;right:1rem;font-size:1.5rem;font-weight:800;color:#e3eaf8;
+}
+.cycle-item h3{font-size:1rem;margin-bottom:.4rem;color:var(--brand-deep)}
+.cycle-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- 词库筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.7rem .9rem .7rem 2.3rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,93,216,.12);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-3);font-size:1.1rem;
+}
+.tag-btn{
+  padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.kw-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:.9rem}
+.kw-card{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.05rem;
+  display:flex;flex-direction:column;gap:.55rem;transition:box-shadow .2s,transform .2s,border-color .2s;
+}
+.kw-card:hover{box-shadow:var(--shadow-sm);transform:translateY(-3px);border-color:#c9d6f2}
+.kw-card .kw-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+.kw-card h3{font-size:.99rem;font-weight:800;margin:0}
+.kw-tag{font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);white-space:nowrap}
+.kw-card p{font-size:.87rem;color:var(--ink-2);margin:0}
+.kw-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:.55rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:none;cursor:pointer;
+  font-size:.84rem;font-family:inherit;color:var(--ink-3);padding:.2rem .35rem;border-radius:8px;transition:color .2s,background .2s;
+}
+.like-btn:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.like-btn.liked{color:#e0457b;font-weight:700}
+.no-result{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem 1rem;border:1px dashed var(--line);border-radius:14px}
+
+/* ---------- 图文分栏 ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.split ul{list-style:none;padding:0;display:grid;gap:.7rem}
+.split ul li{
+  position:relative;padding-left:1.9rem;color:var(--ink-2);font-size:.96rem;
+}
+.split ul li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--accent-soft);color:#0a7f6d;font-size:.78rem;font-weight:800;
+  display:grid;place-items:center;line-height:1;
+}
+
+/* ---------- 案例/评价 ---------- */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1.2rem}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:14px;padding:1.2rem 1.25rem;transition:box-shadow .22s,transform .22s;
+}
+.quote:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.quote p{font-size:.94rem;color:var(--ink-2);font-style:normal}
+.quote footer{display:flex;align-items:center;gap:.65rem;font-size:.86rem;color:var(--ink-3);margin-top:.6rem}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand-soft),var(--accent-soft));display:grid;place-items:center;font-weight:800;color:var(--brand-deep);font-size:.85rem}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item[open]{border-color:#c9d6f2;box-shadow:var(--shadow-sm)}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:700;font-size:1rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";font-size:1.25rem;font-weight:700;color:var(--brand);transition:transform .2s;flex:0 0 auto;
+}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item .faq-body{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#0d8f7c 120%);
+  color:#fff;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1.8rem,5vw,3rem);position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;
+  background:rgba(255,255,255,.09);
+}
+.cta h2{font-size:clamp(1.35rem,3vw,1.9rem);margin-bottom:.5rem;position:relative}
+.cta p{color:rgba(255,255,255,.9);max-width:44em;position:relative}
+.cta .btn-ghost{background:#fff;color:var(--brand-deep);border-color:#fff}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.2rem;position:relative}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#101a2b;color:#c6d0de;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c6d0de}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.5rem;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8f9cb0;
+}
+
+/* ---------- 浮动工具 ---------- */
+.tools{position:fixed;right:clamp(.7rem,2vw,1.4rem);bottom:clamp(.9rem,3vw,1.6rem);display:flex;flex-direction:column;gap:.55rem;z-index:90}
+.tool-btn{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;display:grid;place-items:center;font-size:1.05rem;color:var(--brand-deep);
+  box-shadow:var(--shadow-sm);transition:transform .2s,background .2s,opacity .2s;font-family:inherit;
+}
+.tool-btn:hover{transform:translateY(-3px);background:var(--brand-soft)}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* ---------- Toast ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#101a2b;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:2}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem clamp(1rem,3vw,2rem) 1rem;
+    gap:.15rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .9rem;font-size:.98rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .badge-float{bottom:-12px;font-size:.8rem;padding:.55rem .8rem}
+  .tools{right:.6rem;bottom:.8rem}
+}
+@media (max-width:480px){
+  .hero{padding-top:1.8rem}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{gap:.6rem}
+  .stat b{font-size:1.28rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="婷婷五天月关键词挖掘首页">
+      <span class="logo-mark">TT</span>婷婷五天月关键词挖掘
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#method">挖掘模型</a></li>
+        <li><a href="#cycle">五日节奏</a></li>
+        <li><a href="#keywords">词库示例</a></li>
+        <li><a href="#layout">布局策略</a></li>
+        <li><a href="#feedback">客户反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>五日小周期 · 月度大周期 · 关键词持续更新</span>
+        <h1>婷婷五天月<em>关键词挖掘</em>：把每一个搜索需求都排进时间表</h1>
+        <p class="hero-lead">我们以五天为一个小的关键词采集周期、以一个月为一次完整的词库复盘周期，围绕搜索意图把宽泛词拆成可落地的长尾词组合，让内容生产不再凭感觉，而是每一篇都能对应一个真实的搜索场景。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#keywords">查看词库示例</a>
+          <a class="btn btn-ghost" href="#faq">了解服务方式</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>5 天</b><span>一次完整关键词采集</span></div>
+          <div class="stat"><b>6 类</b><span>搜索意图分层归类</span></div>
+          <div class="stat"><b>30 天</b><span>一次词库全量复盘</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" alt="关键词挖掘团队在屏幕前整理搜索词库与长尾词布局表" loading="lazy" width="1000" height="750">
+        </figure>
+        <div class="badge-float">
+          <strong>▲ 118%</strong>
+          <span>长尾词覆盖提升</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 挖掘模型 ============ -->
+  <section id="method" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">挖掘模型</p>
+        <h2>婷婷五天月关键词挖掘的四层拆解逻辑</h2>
+        <p>关键词挖掘不是堆词，而是把一句话需求拆成可评估、可排序、可排期的结构。我们固定使用四层拆解，任何新词进来都先过一遍这四层。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">①</div>
+          <h3>核心需求层</h3>
+          <p>先锁定用户最想解决的那一个问题，用一个主词代表，再据此确定内容形态——是教程、清单、对比还是工具。核心需求层决定了后续所有长尾词的归属边界。</p>
+        </article>
+        <article class="card">
+          <div class="icon">②</div>
+          <h3>场景限定层</h3>
+          <p>加上时间、地点、人群、设备等限定语，把宽词变成可以单独成文的长尾关键词。限定词越具体，竞争越小，转化意图也越清晰，这一步是关键词挖掘里产出密度最高的。</p>
+        </article>
+        <article class="card">
+          <div class="icon">③</div>
+          <h3>意图判断层</h3>
+          <p>把词分成认知、比较、决策、工具、售后、品牌六类，每类配不同的页面类型与引导动作。意图判断决定了这个词应该放到栏目页、专题页还是单篇文章里。</p>
+        </article>
+        <article class="card">
+          <div class="icon">④</div>
+          <h3>优先级打分层</h3>
+          <p>按搜索量级、竞争强度、内容成本、业务相关度四项各占权重打分，避免把资源浪费在量大但离目标很远的词上。打分结果直接决定本月的关键词布局顺序。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⑤</div>
+          <h3>缺口识别</h3>
+          <p>把现有站点已收录的标题与词库逐条比对，找出「有需求但没内容」「有内容但没对上词」的缺口。缺口清单往往比全新词更值得优先处理，投入产出更稳。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⑥</div>
+          <h3>词间距管理</h3>
+          <p>同一意图下的近似词要做合并与分工，避免站内互相争夺。我们用一个简单的词间距表标注每个词的唯一落点，保证长尾关键词之间既覆盖又不打架。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 五日节奏 ============ -->
+  <section id="cycle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">五日节奏</p>
+        <h2>为什么是「五天一月」：把关键词挖掘拆成可执行的小周期</h2>
+        <p>长周期计划常常停留在计划，短周期动作才真正落地。婷婷五天月关键词挖掘把每五天定义为一次完整的小闭环，一个月正好跑满四到五轮，词库因此保持新鲜。</p>
+      </div>
+      <div class="cycle">
+        <article class="cycle-item">
+          <h3>第 1 天 · 采集</h3>
+          <p>从搜索下拉、相关问题、站内搜索日志与用户提问四个来源汇总原始词组，不加筛选地保留。</p>
+        </article>
+        <article class="cycle-item">
+          <h3>第 2 天 · 清洗</h3>
+          <p>去重、去噪、纠错，剔除无检索量的自造词，并把同一意图的变体归到一个词组之下。</p>
+        </article>
+        <article class="cycle-item">
+          <h3>第 3 天 · 分类</h3>
+          <p>按六类意图打标，同步记录疑似竞争强度与内容成本，形成可筛选的词库表。</p>
+        </article>
+        <article class="cycle-item">
+          <h3>第 4 天 · 打分</h3>
+          <p>用四项权重给词排序，输出本月优先写作清单与长尾关键词布局落点建议。</p>
+        </article>
+        <article class="cycle-item">
+          <h3>第 5 天 · 复盘</h3>
+          <p>回看上一轮已发布内容的排名与点击变化，把表现词反哺进词库，形成滚动迭代。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 词库示例 + 筛选 ============ -->
+  <section id="keywords" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">词库示例</p>
+        <h2>可交互的长尾词库片段</h2>
+        <p>下面是我们词库表的一个片段，支持按意图类型筛选和关键词搜索。你可以直接体验筛选逻辑，也能看到每个词对应的内容形态与落点建议。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="kwSearch" style="position:absolute;left:-9999px">搜索关键词</label>
+          <input type="search" id="kwSearch" placeholder="输入关键词或场景词，例如：教程 / 对比 / 新手">
+        </div>
+        <button class="tag-btn" data-filter="all" aria-pressed="true">全部词</button>
+        <button class="tag-btn" data-filter="认知" aria-pressed="false">认知类</button>
+        <button class="tag-btn" data-filter="比较" aria-pressed="false">比较类</button>
+        <button class="tag-btn" data-filter="决策" aria-pressed="false">决策类</button>
+        <button class="tag-btn" data-filter="工具" aria-pressed="false">工具类</button>
+        <button class="tag-btn" data-filter="品牌" aria-pressed="false">品牌类</button>
+      </div>
+
+      <div class="kw-list" id="kwList">
+        <article class="kw-card" data-tag="认知" data-text="关键词挖掘新手教程 入门 基础 五天">
+          <div class="kw-top"><h3>关键词挖掘新手入门教程</h3><span class="kw-tag">认知</span></div>
+          <p>面向零基础读者，解释什么是关键词挖掘、为什么要做长尾词，适合放在专题首页作为入口。</p>
+          <div class="kw-meta">
+            <span>建议形态：长文教程</span>
+            <button class="like-btn" type="button" data-count="126">♥ <span>126</span></button>
+          </div>
+        </article>
+        <article class="kw-card" data-tag="比较" data-text="关键词挖掘工具对比 软件 推荐 免费">
+          <div class="kw-top"><h3>关键词挖掘工具对比与选择</h3><span class="kw-tag">比较</span></div>
+          <p>横向对比几类关键词工具的数据来源、长尾词覆盖与导出限制，帮助用户做取舍。</p>
+          <div class="kw-meta">
+            <span>建议形态：对比表 + 点评</span>
+            <button class="like-btn" type="button" data-count="98">♥ <span>98</span></button>
+          </div>
+        </article>
+        <article class="kw-card" data-tag="决策" data-text="怎么制定关键词布局 排期 月度计划">
+          <div class="kw-top"><h3>月度关键词布局怎么排期</h3><span class="kw-tag">决策</span></div>
+          <p>给出按周排稿的模板，说明低竞争长尾词与主词的先后顺序与配比。</p>
+          <div class="kw-meta">
+            <span>建议形态：模板 + 行动清单</span>
+            <button class="like-btn" type="button" data-count="77">♥ <span>77</span></button>
+          </div>
+        </article>
+        <article class="kw-card" data-tag="工具" data-text="关键词挖掘表格 模板 下载 Excel">
+          <div class="kw-top"><h3>关键词挖掘表格模板</h3><span class="kw-tag">工具</span></div>
+          <p>包含清洗、意图打标、优先级打分三张工作表，可直接复制到自己的表格工具中使用。</p>
+          <div class="kw-meta">
+            <span>建议形态：下载页 + 使用说明</span>
+            <button class="like-btn" type="button" data-count="154">♥ <span>154</span></button>
+          </div>
+        </article>
+        <article class="kw-card" data-tag="认知" data-text="五天周期 采集 复盘 关键词 方法">
+          <div class="kw-top"><h3>五日周期关键词采集方法</h3><span class="kw-tag">认知</span></div>
+          <p>解释为什么把采集、清洗、分类、打分、复盘压进五个工作日，以及每步的判断标准。</p>
+          <div class="kw-meta">
+            <span>建议形态：方法解析</span>
+            <button class="like-btn" type="button" data-count="63">♥ <span>63</span></button>
+          </div>
+        </article>
+        <article class="kw-card" data-tag="比较" data-text="长尾词 宽泛词 区别 效果 对比">
+          <div class="kw-top"><h3>长尾词和宽泛词到底怎么分工</h3><span class="kw-tag">比较</span></div>
+          <p>用两组真实词表示例说明两者的流量结构差异，以及站内如何避免互相争夺。</p>
+          <div class="kw-meta">
+            <span>建议形态：案例拆解</span>
+            <button class="like-btn" type="button" data-count="112">♥ <span>112</span></button>
+          </div>
+        </article>
+        <article class="kw-card" data-tag="决策" data-text="搜索意图 判断 识别 用户需求">
+          <div class="kw-top"><h3>搜索意图判断的六个信号</h3><span class="kw-tag">决策</span></div>
+          <p>从词形、修饰语、组合词、用户日志等角度给出可操作的意图判断依据。</p>
+          <div class="kw-meta">
+            <span>建议形态：清单 + 判定表</span>
+            <button class="like-btn" type="button" data-count="88">♥ <span>88</span></button>
+          </div>
+        </article>
+        <article class="kw-card" data-tag="工具" data-text="词库去重 清洗 脚本 批量">
+          <div class="kw-top"><h3>词库批量去重与清洗</h3><span class="kw-tag">工具</span></div>
+          <p>介绍常见的批量处理思路，包含纠错、拆分、合并与无效词剔除四个环节。</p>
+          <div class="kw-meta">
+            <span>建议形态：操作指南</span>
+            <button class="like-btn" type="button" data-count="71">♥ <span>71</span></button>
+          </div>
+        </article>
+        <article class="kw-card" data-tag="品牌" data-text="婷婷五天月关键词挖掘 服务 介绍">
+          <div class="kw-top"><h3>婷婷五天月关键词挖掘服务说明</h3><span class="kw-tag">品牌</span></div>
+          <p>介绍服务范围、交付物、周期安排与协作方式，作为品牌主页的核心承接页。</p>
+          <div class="kw-meta">
+            <span>建议形态：品牌介绍页</span>
+            <button class="like-btn" type="button" data-count="45">♥ <span>45</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 布局策略 ============ -->
+  <section id="layout">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">布局策略</p>
+        <h2>从词库到页面：关键词落地前的四个检查</h2>
+        <p>词挖得再全，落不到页面上就没有意义。婷婷五天月关键词挖掘在交付词库的同时，会一并给出落点建议，避免内容和词对不上。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="团队在白板上梳理关键词落点与页面结构，规划长尾词布局" loading="lazy" width="900" height="620">
+        </figure>
+        <div>
+          <ul>
+            <li>一个页面只承接一个主要搜索意图，标题同时覆盖主词与一到两个长尾关键词。</li>
+            <li>近似词做合并而不是拆分，能并成一篇的绝不拆成两篇，避免站内消耗。</li>
+            <li>栏目页承接比较与工具类词，文章页承接认知与决策类词，职责边界提前定好。</li>
+            <li>每轮排期控制同类词密度，同一意图下不同页面之间保留内容差异，不做简单复制。</li>
+            <li>发布后按五日周期回看排名与点击，表现好的词追加子词，表现差的词回炉判断。</li>
+            <li>关键词挖掘的结果要沉淀成可持续更新的表，而不是一次性交付的清单。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 客户反馈 ============ -->
+  <section id="feedback" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">客户反馈</p>
+        <h2>他们如何用五天周期把词库跑起来</h2>
+        <p>以下反馈来自使用过婷婷五天月关键词挖掘协作方式的团队，重点在于词库是否真的能支撑内容排期。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>以前我们每季度才做一次关键词梳理，很多词等写出来时热度已经过了。改成五天一轮之后，采到的新词一周内就能排进写作清单，长尾关键词的命中率明显高了一截。</p>
+          <footer><span class="avatar">陈</span><span>陈先生 · 内容运营负责人</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>最有价值的是意图打标那一步。同一批关键词按六类分完之后，我们发现原来有一半篇目其实在抢同一个意图，合并之后站内竞争问题基本解决了。</p>
+          <footer><span class="avatar">林</span><span>林女士 · 企业站编辑</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>优先级打分表让我们第一次有了统一的判断标准，不再是谁想写什么就写什么。每月复盘时对着词库看数据，讨论效率比过去高很多。</p>
+          <footer><span class="avatar">周</span><span>周先生 · 内容团队主管</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">常见问题</p>
+        <h2>关于关键词挖掘的常见疑问</h2>
+        <p>如果你正在考虑引入这套方法，下面几个问题最常被问到。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>一定要按五天周期来吗？</summary>
+          <div class="faq-body">不是强制。五天只是我们把采集、清洗、分类、打分、复盘压进一个可执行闭环的最小单元。团队人少时可以把步子拉长，但尽量保持「采集到复盘」这个顺序不被打乱，词库才不会变成一次性产物。</div>
+        </details>
+        <details class="faq-item">
+          <summary>关键词挖掘需要用到付费数据吗？</summary>
+          <div class="faq-body">不必须。搜索下拉、相关问题、站内搜索日志、客服高频问题都是很好的来源。付费数据主要在竞争强度判断上更有参考价值，但前期用替代指标也能排出大致的优先级。</div>
+        </details>
+        <details class="faq-item">
+          <summary>长尾关键词挖出来之后怎么排期？</summary>
+          <div class="faq-body">一般把低竞争、意图明确的决策类与工具类词放在前面，认知类长文放在后面。同一意图下只保留一个落点，其余变体作为该页的辅助词出现，而不是单独成文。</div>
+        </details>
+        <details class="faq-item">
+          <summary>一个月的词库规模一般多少合适？</summary>
+          <div class="faq-body">取决于内容产能。更实际的算法是先确定每月能稳定产出的篇目数，再按每篇 1 个主词加 2 到 4 个长尾词反推词库规模，剩余的词留在池子里等下一轮。</div>
+        </details>
+        <details class="faq-item">
+          <summary>旧的词库要怎么处理？</summary>
+          <div class="faq-body">每轮复盘时把已发布词标上状态，按排名与点击分成继续加码、内容改造、降级观察三类。词库是活的，定期清理和补充比一次挖得很满更重要。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把下一轮关键词挖掘排进日程</h2>
+        <p>如果你希望用可执行的小周期替代每次临时的选题会议，可以从一份词库表开始。婷婷五天月关键词挖掘会先给出一个五日采集结果，再由你判断是否继续推进。</p>
+        <div class="cta-actions">
+          <a class="btn btn-ghost" href="#keywords">回看词库示例</a>
+          <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>婷婷五天月关键词挖掘</h3>
+        <p style="font-size:.92rem;color:#9fadc0">以五日为小周期、以月为大周期的关键词挖掘与长尾关键词布局服务，帮助内容团队把搜索需求变成可排期的写作清单。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#method">挖掘模型</a></li>
+          <li><a href="#cycle">五日节奏</a></li>
+          <li><a href="#keywords">词库示例</a></li>
+          <li><a href="#layout">布局策略</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#keywords">长尾关键词筛选</a></li>
+          <li><a href="#faq">关键词挖掘常见问题</a></li>
+          <li><a href="#feedback">词库复盘案例</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 婷婷五天月关键词挖掘 · 关键词挖掘与长尾关键词布局服务</span>
+      <span>更新时间：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="tools">
+  <button class="tool-btn" id="copyLink2" type="button" title="复制页面链接" aria-label="复制页面链接">🔗</button>
+  <button class="tool-btn" id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"婷婷五天月关键词挖掘",
+  "url":"https://www.ttwtykw.com/",
+  "inLanguage":"zh-CN",
+  "description":"婷婷五天月关键词挖掘服务，围绕五日月度周期完成关键词收集、长尾关键词布局与搜索意图分析，输出可执行的词库与内容排期。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"婷婷五天月关键词挖掘"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"一定要按五天周期来吗？","acceptedAnswer":{"@type":"Answer","text":"五天是把采集、清洗、分类、打分、复盘压进一个可执行闭环的最小单元，团队人少时可适当拉长，但应保持采集到复盘的顺序。"}},
+    {"@type":"Question","name":"关键词挖掘需要用到付费数据吗？","acceptedAnswer":{"@type":"Answer","text":"不必须。搜索下拉、相关问题、站内搜索日志与客服高频问题都是有效来源，付费数据主要辅助竞争强度判断。"}},
+    {"@type":"Question","name":"长尾关键词挖出来之后怎么排期？","acceptedAnswer":{"@type":"Answer","text":"优先安排低竞争且意图明确的决策类与工具类词，认知类长文靠后，同一意图只保留一个落点。"}},
+    {"@type":"Question","name":"一个月的词库规模一般多少合适？","acceptedAnswer":{"@type":"Answer","text":"根据每月可稳定产出的篇目数反推，每篇对应一个主词与两到四个长尾关键词。"}}
+  ]
+}
+</script>
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 滚动进度 + 回到顶部 ---------- */
+  var bar = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    bar.style.width = p + '%';
+    toTop.classList.toggle('show', h.scrollTop > 420);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('本页链接已复制到剪贴板'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('copyLink2').addEventListener('click', copyLink);
+
+  /* ---------- 词库筛选 + 搜索 ---------- */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#kwList .kw-card'));
+  var searchInput = document.getElementById('kwSearch');
+  var kwList = document.getElementById('kwList');
+  var currentTag = 'all';
+  var emptyBox = document.createElement('p');
+  emptyBox.className = 'no-result';
+  emptyBox.textContent = '没有匹配到关键词，试试“教程”“对比”或“新手”等词。';
+  emptyBox.style.display = 'none';
+  kwList.appendChild(emptyBox);
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var vis = tagOk && qOk;
+      card.style.display = vis ? '' : 'none';
+      if(vis) shown++;
+    });
+    emptyBox.style.display = shown === 0 ? '' : 'none';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- 点赞 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      n = liked ? n + 1 : n - 1;
+      span.textContent = n;
+      btn.setAttribute('aria-label', liked ? '已点赞，点击取消' : '点赞该关键词');
+    });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navA = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.getAttribute('id');
+          navA.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
